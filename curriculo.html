@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Currículo | Judyson Andrade Justino</title>
+
+<style>
+:root {
+  --navy:#081d35;
+  --navy2:#12395b;
+  --blue:#087ea4;
+  --cyan:#35c2e8;
+  --light:#eef7fa;
+  --lighter:#f7fbfc;
+  --white:#ffffff;
+  --text:#283b4d;
+  --muted:#687b8d;
+  --line:#d8e5ea;
+  --background:#dfe5e8;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin:0;
+  padding:35px 0;
+  color:var(--text);
+  background:var(--background);
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+.page {
+  position:relative;
+  width:210mm;
+  min-height:297mm;
+  margin:0 auto 35px;
+  overflow:hidden;
+  background:var(--white);
+  box-shadow:0 15px 40px rgba(8,29,53,.15);
+}
+
+.top-line {
+  height:7px;
+  background:linear-gradient(
+    90deg,
+    var(--cyan),
+    var(--blue),
+    var(--navy)
+  );
+}
+
+/* =======================
+   CABEÇALHO
+======================= */
+
+.header {
+  position:relative;
+  padding:27px 35px 25px;
+  color:white;
+  background:linear-gradient(
+    120deg,
+    #081d35 0%,
+    #0a2847 65%,
+    #0d3554 100%
+  );
+  overflow:hidden;
+}
+
+.header::after {
+  content:"";
+  position:absolute;
+  width:270px;
+  height:270px;
+  right:-120px;
+  top:-125px;
+  border:32px solid rgba(53,194,232,.09);
+  border-radius:50%;
+}
+
+.header-content {
+  position:relative;
+  z-index:2;
+}
+
+.identity {
+  display:grid;
+  grid-template-columns:1fr 112px;
+  gap:26px;
+  align-items:center;
+}
+
+.header h1 {
+  margin:0;
+  font-size:30px;
+  line-height:1.08;
+  letter-spacing:.2px;
+  font-weight:800;
+}
+
+.professional-title {
+  margin:8px 0 15px;
+  color:#bcecff;
+  font-size:13px;
+  font-weight:600;
+}
+
+/* FOTO */
+
+.profile-photo-wrapper {
+  width:112px;
+  height:112px;
+  padding:4px;
+  border-radius:50%;
+  background:linear-gradient(
+    135deg,
+    var(--cyan),
+    var(--blue)
+  );
+  box-shadow:0 9px 25px rgba(0,0,0,.25);
+}
+
+.profile-photo {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 20%;
+  border-radius:50%;
+  border:3px solid var(--navy);
+}
+
+/* CONTATOS */
+
+.contacts {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 15px;
+  max-width:610px;
+}
+
+.contact {
+  display:flex;
+  align-items:center;
+  gap:5px;
+  color:#effaff;
+  font-size:8.6px;
+  line-height:1.4;
+}
+
+.contact-icon {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-width:17px;
+  height:17px;
+  color:var(--cyan);
+  border:1px solid rgba(53,194,232,.35);
+  border-radius:50%;
+  font-size:7px;
+  font-weight:800;
+}
+
+.contact-link:hover {
+  color:var(--cyan);
+}
+
+/* =======================
+   PÁGINA 1
+======================= */
+
+.page-grid {
+  display:grid;
+  grid-template-columns:30% 70%;
+  min-height:238mm;
+}
+
+.sidebar {
+  padding:25px 21px 34px 28px;
+  background:linear-gradient(
+    180deg,
+    #f0f8fa,
+    #f8fbfc
+  );
+  border-right:1px solid var(--line);
+}
+
+.main {
+  padding:25px 29px 35px 27px;
+}
+
+.section {
+  margin-bottom:21px;
+}
+
+.section-title {
+  display:flex;
+  align-items:center;
+  margin:0 0 13px;
+  color:var(--navy);
+  font-size:12px;
+  line-height:1;
+  font-weight:800;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.main .section-title::after,
+.page-two-content .section-title::after {
+  content:"";
+  flex:1;
+  height:2px;
+  margin-left:10px;
+  background:linear-gradient(
+    90deg,
+    var(--blue),
+    rgba(8,126,164,.05)
+  );
+}
+
+.sidebar .section-title {
+  font-size:10.3px;
+}
+
+.sidebar .section-title::before {
+  content:"";
+  width:4px;
+  height:16px;
+  margin-right:7px;
+  border-radius:5px;
+  background:var(--blue);
+}
+
+/* PERFIL */
+
+.summary {
+  margin:0;
+  color:#405568;
+  font-size:8.5px;
+  line-height:1.55;
+}
+
+/* FORMAÇÃO */
+
+.education {
+  position:relative;
+  margin-bottom:15px;
+  padding-left:13px;
+}
+
+.education::before {
+  content:"";
+  position:absolute;
+  left:0;
+  top:4px;
+  width:6px;
+  height:6px;
+  border:2px solid var(--blue);
+  border-radius:50%;
+  background:white;
+}
+
+.education-title {
+  margin:0 0 3px;
+  color:var(--navy);
+  font-size:8.8px;
+  line-height:1.35;
+  font-weight:800;
+}
+
+.education-place {
+  margin:0;
+  color:var(--muted);
+  font-size:7.5px;
+  line-height:1.4;
+}
+
+.education-date {
+  display:inline-block;
+  margin-top:5px;
+  padding:3px 6px;
+  color:var(--blue);
+  background:#deeff5;
+  border-radius:10px;
+  font-size:6.8px;
+  font-weight:700;
+}
+
+/* SKILLS */
+
+.skills {
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px;
+}
+
+.skill {
+  padding:4px 6px;
+  color:var(--navy2);
+  background:var(--white);
+  border:1px solid #cfe1e8;
+  border-radius:4px;
+  font-size:7px;
+  font-weight:700;
+}
+
+/* IDIOMA */
+
+.language-header {
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:5px;
+  font-size:8px;
+}
+
+.language-name {
+  color:var(--navy);
+  font-weight:800;
+}
+
+.language-level {
+  color:var(--muted);
+}
+
+.language-bar {
+  height:5px;
+  background:#dbe8ed;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.language-progress {
+  width:60%;
+  height:100%;
+  background:linear-gradient(
+    90deg,
+    var(--blue),
+    var(--cyan)
+  );
+}
+
+/* =======================
+   EXPERIÊNCIAS
+======================= */
+
+.timeline {
+  position:relative;
+  padding-left:20px;
+}
+
+.timeline::before {
+  content:"";
+  position:absolute;
+  top:4px;
+  bottom:2px;
+  left:5px;
+  width:2px;
+  background:#cadde5;
+}
+
+.experience {
+  position:relative;
+  margin-bottom:15px;
+}
+
+.experience::before {
+  content:"";
+  position:absolute;
+  left:-20px;
+  top:4px;
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:var(--blue);
+  border:2px solid white;
+  box-shadow:
+    0 0 0 2px rgba(8,126,164,.18);
+}
+
+.experience.featured::before {
+  background:var(--cyan);
+  box-shadow:
+    0 0 0 3px rgba(53,194,232,.20);
+}
+
+.experience-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:10px;
+  margin-bottom:3px;
+}
+
+.company {
+  color:var(--navy);
+  font-size:9.5px;
+  line-height:1.3;
+  font-weight:800;
+}
+
+.period {
+  flex-shrink:0;
+  color:var(--blue);
+  font-size:7px;
+  font-weight:800;
+}
+
+.role {
+  margin-bottom:4px;
+  color:var(--blue);
+  font-size:8px;
+  font-weight:700;
+}
+
+.project-context {
+  margin:0 0 6px;
+  color:var(--muted);
+  font-size:7.2px;
+  font-style:italic;
+  line-height:1.4;
+}
+
+.experience-description {
+  margin:0;
+  color:#465d70;
+  font-size:7.4px;
+  line-height:1.42;
+}
+
+.experience-list {
+  margin:4px 0 0;
+  padding-left:14px;
+  color:#465d70;
+  font-size:7.2px;
+  line-height:1.38;
+}
+
+.experience-list li {
+  margin-bottom:2px;
+}
+
+/* TAGS DE TECNOLOGIAS */
+
+.experience-tech {
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin-top:7px;
+}
+
+.experience-tech span {
+  display:inline-block;
+  padding:3px 6px;
+  color:#00749b;
+  background:#edf7fa;
+  border-radius:5px;
+  font-size:6.25px;
+  line-height:1.2;
+  font-weight:800;
+  white-space:nowrap;
+}
+
+/* =======================
+   PÁGINA 2
+======================= */
+
+.page-two-header {
+  padding:26px 36px;
+  color:white;
+  background:linear-gradient(
+    120deg,
+    var(--navy),
+    #0a3152
+  );
+}
+
+.page-two-header h2 {
+  margin:0;
+  font-size:23px;
+  font-weight:800;
+}
+
+.page-two-header p {
+  margin:5px 0 0;
+  color:#bcecff;
+  font-size:9.5px;
+}
+
+.page-two-content {
+  padding:27px 36px 40px;
+}
+
+/* PROJETOS */
+
+.projects-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:13px;
+}
+
+.project-card {
+  position:relative;
+  padding:15px 16px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fff;
+  overflow:hidden;
+}
+
+.project-card::before {
+  content:"";
+  position:absolute;
+  top:0;
+  bottom:0;
+  left:0;
+  width:4px;
+  background:linear-gradient(
+    var(--blue),
+    var(--cyan)
+  );
+}
+
+.featured-project {
+  grid-column:1 / -1;
+  padding:18px;
+  border:1px solid #acd4e3;
+  background:linear-gradient(
+    135deg,
+    white,
+    #f1fbfe
+  );
+}
+
+.project-label {
+  margin-bottom:5px;
+  color:var(--blue);
+  font-size:7px;
+  font-weight:800;
+  letter-spacing:.7px;
+  text-transform:uppercase;
+}
+
+.project-title {
+  margin:0 0 5px;
+  color:var(--navy);
+  font-size:10px;
+  font-weight:800;
+}
+
+.featured-project .project-title {
+  font-size:14px;
+}
+
+.project-subtitle {
+  margin:-1px 0 8px;
+  color:var(--blue);
+  font-size:8px;
+  font-weight:700;
+}
+
+.project-description {
+  margin:0 0 9px;
+  color:#50677a;
+  font-size:7.8px;
+  line-height:1.5;
+}
+
+.project-tags {
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+}
+
+.project-tag {
+  padding:3px 6px;
+  color:var(--blue);
+  background:var(--light);
+  border-radius:4px;
+  font-size:6.5px;
+  font-weight:800;
+}
+
+.project-link {
+  display:inline-block;
+  margin-top:9px;
+  color:var(--blue);
+  font-size:7.4px;
+  font-weight:800;
+}
+
+/* INFORMAÇÕES */
+
+.info-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:27px;
+  margin-top:22px;
+}
+
+.clean-list {
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+
+.clean-list li {
+  position:relative;
+  margin-bottom:10px;
+  padding-left:13px;
+  color:#465b6e;
+  font-size:7.8px;
+  line-height:1.42;
+}
+
+.clean-list li::before {
+  content:"";
+  position:absolute;
+  left:0;
+  top:4px;
+  width:5px;
+  height:5px;
+  border-radius:50%;
+  background:var(--blue);
+}
+
+.item-title {
+  display:block;
+  color:var(--navy);
+  font-size:8px;
+  font-weight:800;
+}
+
+.item-detail {
+  display:block;
+  margin-top:2px;
+  color:var(--muted);
+  font-size:7px;
+  line-height:1.4;
+}
+
+/* EXPERIÊNCIAS ANTERIORES */
+
+.previous-experience-box {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+  margin-top:10px;
+}
+
+.previous-item {
+  padding:10px 12px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:var(--lighter);
+}
+
+.previous-company {
+  margin-bottom:3px;
+  color:var(--navy);
+  font-size:8px;
+  font-weight:800;
+}
+
+.previous-role {
+  color:#50677a;
+  font-size:7.2px;
+  line-height:1.4;
+}
+
+.previous-period {
+  margin-top:4px;
+  color:var(--blue);
+  font-size:6.8px;
+  font-weight:700;
+}
+
+/* FOOTER */
+
+.footer {
+  position:absolute;
+  right:28px;
+  bottom:13px;
+  color:#90a0ae;
+  font-size:6.5px;
+  letter-spacing:.5px;
+}
+
+/* =======================
+   IMPRESSÃO
+======================= */
+
+@page {
+  size:A4;
+  margin:0;
+}
+
+@media print {
+
+  body {
+    padding:0;
+    background:white;
+  }
+
+  .page {
+    width:210mm;
+    height:297mm;
+    min-height:297mm;
+    margin:0;
+    box-shadow:none;
+    page-break-after:always;
+  }
+
+  .page:last-child {
+    page-break-after:auto;
+  }
+
+  * {
+    print-color-adjust:exact;
+    -webkit-print-color-adjust:exact;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ==========================================
+     PÁGINA 1
+========================================== -->
+
+<main class="page">
+
+<div class="top-line"></div>
+
+<header class="header">
+
+<div class="header-content">
+
+<div class="identity">
+
+<div>
+
+<h1>Judyson Andrade Justino</h1>
+
+<p class="professional-title">
+Desenvolvedor Full Stack | Inteligência Artificial | Pesquisa & Inovação
+</p>
+
+<div class="contacts">
+
+<div class="contact">
+<span class="contact-icon">⌖</span>
+Natal, RN
+</div>
+
+<a
+class="contact contact-link"
+href="mailto:Andradejudyson@gmail.com">
+
+<span class="contact-icon">@</span>
+Andradejudyson@gmail.com
+</a>
+
+<a
+class="contact contact-link"
+href="tel:+5584991464482">
+
+<span class="contact-icon">☎</span>
+(84) 99146-4482
+</a>
+
+<a
+class="contact contact-link"
+href="http://www.linkedin.com/in/judyson-justino-82978a379"
+target="_blank">
+
+<span class="contact-icon">in</span>
+LinkedIn
+</a>
+
+<a
+class="contact contact-link"
+href="https://github.com/Judysonandrade"
+target="_blank">
+
+<span class="contact-icon">&lt;/&gt;</span>
+GitHub
+</a>
+
+<a
+class="contact contact-link"
+href="https://github.com/Judysonandrade"
+target="_blank">
+
+<span class="contact-icon">↗</span>
+Portfólio
+</a>
+
+</div>
+</div>
+
+<div class="profile-photo-wrapper">
+
+<img
+class="profile-photo"
+src="foto-judyson.jpg"
+alt="Foto profissional">
+
+</div>
+
+</div>
+</div>
+
+</header>
+
+
+<div class="page-grid">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<section class="section">
+
+<h2 class="section-title">
+Perfil profissional
+</h2>
+
+<p class="summary">
+Estudante de Engenharia de Computação e desenvolvedor
+Full Stack com experiência em desenvolvimento web,
+inteligência artificial, automação, análise de dados e
+pesquisa aplicada. Atua na construção de aplicações e
+plataformas digitais com Python e JavaScript, além de
+projetos envolvendo APIs, sistemas de informação,
+processamento de dados e IA. Possui experiência em
+ambientes de pesquisa, inovação tecnológica e
+desenvolvimento de soluções voltadas a problemas reais.
+</p>
+
+</section>
+
+
+<section class="section">
+
+<h2 class="section-title">
+Formação
+</h2>
+
+<div class="education">
+
+<h3 class="education-title">
+Engenharia de Computação
+</h3>
+
+<p class="education-place">
+Universidade Federal do Rio Grande do Norte — UFRN
+</p>
+
+<span class="education-date">
+Previsão: 2029
+</span>
+
+</div>
+
+
+<div class="education">
+
+<h3 class="education-title">
+Bacharelado em Ciência e Tecnologia
+</h3>
+
+<p class="education-place">
+Universidade Federal do Rio Grande do Norte — UFRN
+</p>
+
+<span class="education-date">
+Concluído em 2024
+</span>
+
+</div>
+
+
+<div class="education">
+
+<h3 class="education-title">
+Técnico Integrado em Informática
+</h3>
+
+<p class="education-place">
+CEEP Professora Lourdinha Guerra
+</p>
+
+<span class="education-date">
+Concluído em 2020
+</span>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<h2 class="section-title">
+Tecnologias
+</h2>
+
+<div class="skills">
+
+<span class="skill">Python</span>
+<span class="skill">JavaScript</span>
+<span class="skill">Django</span>
+<span class="skill">FastAPI</span>
+<span class="skill">Java</span>
+<span class="skill">Spring Boot</span>
+<span class="skill">Golang</span>
+<span class="skill">Pandas</span>
+<span class="skill">NumPy</span>
+<span class="skill">SciPy</span>
+<span class="skill">APIs REST</span>
+<span class="skill">SQL</span>
+<span class="skill">Git/GitHub</span>
+<span class="skill">Power Automate</span>
+<span class="skill">Copilot Studio</span>
+<span class="skill">IA Generativa</span>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<h2 class="section-title">
+Idioma
+</h2>
+
+<div class="language-header">
+
+<span class="language-name">
+Inglês
+</span>
+
+<span class="language-level">
+Intermediário
+</span>
+
+</div>
+
+<div class="language-bar">
+<div class="language-progress"></div>
+</div>
+
+</section>
+
+</aside>
+
+
+<!-- ==========================================
+     EXPERIÊNCIAS
+========================================== -->
+
+<section class="main">
+
+<section class="section">
+
+<h2 class="section-title">
+Experiência profissional
+</h2>
+
+<div class="timeline">
+
+<!-- UFRN -->
+
+<article class="experience featured">
+
+<div class="experience-header">
+
+<span class="company">
+Universidade Federal do Rio Grande do Norte — UFRN
+</span>
+
+<span class="period">
+SET/2026 — ATUAL
+</span>
+
+</div>
+
+<div class="role">
+Desenvolvedor Full Stack | Iniciação Tecnológica (PIBITI)
+</div>
+
+<p class="project-context">
+Observatório de Tecnologia Social OTS-Seridó
+</p>
+
+<ul class="experience-list">
+
+<li>
+Desenvolvimento full stack de plataforma digital colaborativa
+voltada ao mapeamento e disseminação de tecnologias sociais.
+</li>
+
+<li>
+Atuação no levantamento de requisitos, arquitetura,
+prototipação e desenvolvimento de funcionalidades front-end
+e back-end.
+</li>
+
+<li>
+Desenvolvimento de recursos para cadastro colaborativo,
+visualização de dados, dashboards e informações georreferenciadas.
+</li>
+
+<li>
+Participação em integração SIG, testes, documentação técnica
+e evolução incremental da plataforma.
+</li>
+
+</ul>
+
+<div class="experience-tech">
+
+<span>Python</span>
+<span>JavaScript</span>
+<span>Full Stack</span>
+<span>SIG</span>
+<span>Git/GitHub</span>
+
+</div>
+
+</article>
+
+
+<!-- LAIS / IFRN -->
+
+<article class="experience">
+
+<div class="experience-header">
+
+<span class="company">
+LAIS / IFRN
+</span>
+
+<span class="period">
+AGO/2026 — ATUAL
+</span>
+
+</div>
+
+<div class="role">
+Pesquisador de Desenvolvimento e Inovação
+</div>
+
+<p class="experience-description">
+Desenvolvimento de aplicações web, processamento e análise
+de sinais e dados de fNIRS, criação de visualizações de HbO/HbR
+e apoio a projetos de pesquisa, inovação e saúde digital.
+</p>
+
+<div class="experience-tech">
+
+<span>Python</span>
+<span>Django</span>
+<span>Matplotlib</span>
+<span>Seaborn</span>
+<span>Pandas</span>
+<span>NumPy</span>
+<span>SciPy</span>
+<span>MNE-Python</span>
+<span>MNE-NIRS</span>
+<span>Plotly</span>
+<span>Nilearn</span>
+
+</div>
+
+</article>
+
+
+<!-- DOUTOR PC -->
+
+<article class="experience">
+
+<div class="experience-header">
+
+<span class="company">
+Doutor PC
+</span>
+
+<span class="period">
+FEV/2026 — NOV/2026
+</span>
+
+</div>
+
+<div class="role">
+Estagiário em Educação Corporativa e Inteligência Artificial
+</div>
+
+<p class="experience-description">
+Desenvolvimento de agentes de inteligência artificial,
+automações e fluxos de processos, integração com serviços
+por APIs REST e apoio a iniciativas de transformação digital.
+</p>
+
+<div class="experience-tech">
+
+<span>Microsoft Copilot</span>
+<span>Copilot Studio</span>
+<span>IA Generativa</span>
+<span>Power Automate</span>
+<span>APIs REST</span>
+<span>SharePoint</span>
+<span>Engenharia de Prompt</span>
+
+</div>
+
+</article>
+
+
+<!-- IMD -->
+
+<article class="experience">
+
+<div class="experience-header">
+
+<span class="company">
+Instituto Metrópole Digital — UFRN
+</span>
+
+<span class="period">
+JUN/2024 — SET/2026
+</span>
+
+</div>
+
+<div class="role">
+Bolsista de Apoio Técnico
+</div>
+
+<p class="experience-description">
+Atendimento acadêmico, análise exploratória de dados e
+desenvolvimento de scripts e automações para otimização
+de processos administrativos.
+</p>
+
+<div class="experience-tech">
+
+<span>Google Apps Script</span>
+<span>JavaScript</span>
+<span>Python</span>
+
+</div>
+
+</article>
+
+
+<!-- EJECT -->
+
+<article class="experience">
+
+<div class="experience-header">
+
+<span class="company">
+EJECT Empresa Júnior — UFRN
+</span>
+
+<span class="period">
+SET/2025 — DEZ/2025
+</span>
+
+</div>
+
+<div class="role">
+Desenvolvedor Backend
+</div>
+
+<p class="experience-description">
+Desenvolvimento de aplicações web e funcionalidades backend,
+atuando na implementação de regras de negócio, integração
+de sistemas e colaboração no desenvolvimento de soluções web.
+</p>
+
+<div class="experience-tech">
+
+<span>Python</span>
+<span>Django</span>
+
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+</section>
+
+</div>
+
+<div class="footer">
+CURRÍCULO • PÁGINA 1 DE 2
+</div>
+
+</main>
+
+
+<!-- ==========================================
+     PÁGINA 2
+========================================== -->
+
+<main class="page">
+
+<div class="top-line"></div>
+
+<header class="page-two-header">
+
+<h2>
+Projetos & trajetória
+</h2>
+
+<p>
+Judyson Andrade Justino • Desenvolvimento • Inteligência Artificial • Pesquisa e Inovação
+</p>
+
+</header>
+
+
+<div class="page-two-content">
+
+<section class="section">
+
+<h2 class="section-title">
+Projetos em destaque
+</h2>
+
+<div class="projects-grid">
+
+<!-- OTS -->
+
+<article class="project-card featured-project">
+
+<div class="project-label">
+PROJETO EM DESTAQUE • PIBITI / UFRN
+</div>
+
+<h3 class="project-title">
+OTS-Seridó
+</h3>
+
+<div class="project-subtitle">
+Observatório de Tecnologia Social para o Seridó
+</div>
+
+<p class="project-description">
+Desenvolvimento full stack de uma plataforma digital
+colaborativa voltada ao registro, organização, mapeamento
+e disseminação de tecnologias sociais. A solução contempla
+cadastro colaborativo, informações georreferenciadas,
+visualização de dados e indicadores territoriais.
+</p>
+
+<div class="project-tags">
+
+<span class="project-tag">Full Stack</span>
+<span class="project-tag">Python</span>
+<span class="project-tag">JavaScript</span>
+<span class="project-tag">SIG</span>
+<span class="project-tag">Dados</span>
+<span class="project-tag">Git/GitHub</span>
+
+</div>
+
+</article>
+
+
+<!-- IA -->
+
+<article class="project-card">
+
+<div class="project-label">
+INTELIGÊNCIA ARTIFICIAL
+</div>
+
+<h3 class="project-title">
+Agentes de IA e Automação
+</h3>
+
+<p class="project-description">
+Desenvolvimento de agentes fundamentados em bases de
+conhecimento, integrações e automações para otimização de
+processos utilizando tecnologias do ecossistema Microsoft.
+</p>
+
+<div class="project-tags">
+
+<span class="project-tag">IA Generativa</span>
+<span class="project-tag">Microsoft Copilot</span>
+<span class="project-tag">Copilot Studio</span>
+<span class="project-tag">Power Automate</span>
+<span class="project-tag">SharePoint</span>
+<span class="project-tag">APIs REST</span>
+
+</div>
+
+</article>
+
+
+<!-- FNIRS -->
+
+<article class="project-card">
+
+<div class="project-label">
+PESQUISA • SAÚDE DIGITAL
+</div>
+
+<h3 class="project-title">
+Processamento e visualização de sinais fNIRS
+</h3>
+
+<p class="project-description">
+Processamento e análise computacional de dados de fNIRS,
+incluindo organização de dados, manipulação de sinais
+HbO/HbR, análises numéricas e produção de visualizações
+para investigação de resultados.
+</p>
+
+<div class="project-tags">
+
+<span class="project-tag">Python</span>
+<span class="project-tag">MNE-NIRS</span>
+<span class="project-tag">NumPy</span>
+<span class="project-tag">SciPy</span>
+<span class="project-tag">Pandas</span>
+<span class="project-tag">Matplotlib</span>
+<span class="project-tag">Seaborn</span>
+<span class="project-tag">Plotly</span>
+
+</div>
+
+</article>
+
+
+<!-- WEB -->
+
+<article class="project-card">
+
+<div class="project-label">
+DESENVOLVIMENTO
+</div>
+
+<h3 class="project-title">
+Aplicações Web & Backend
+</h3>
+
+<p class="project-description">
+Construção de aplicações, APIs e funcionalidades backend,
+incluindo regras de negócio, integração de sistemas e
+desenvolvimento de soluções web.
+</p>
+
+<div class="project-tags">
+
+<span class="project-tag">Python</span>
+<span class="project-tag">Django</span>
+<span class="project-tag">FastAPI</span>
+<span class="project-tag">REST API</span>
+<span class="project-tag">JavaScript</span>
+
+</div>
+
+<a
+class="project-link"
+href="https://github.com/Judysonandrade"
+target="_blank">
+
+GitHub ↗
+
+</a>
+
+</article>
+
+</div>
+
+</section>
+
+
+<!-- CURSOS / ATIVIDADES -->
+
+<div class="info-grid">
+
+<section>
+
+<h2 class="section-title">
+Cursos
+</h2>
+
+<ul class="clean-list">
+
+<li>
+<span class="item-title">
+CSS e HTML
+</span>
+<span class="item-detail">
+Alura • Concluído em 2024
+</span>
+</li>
+
+<li>
+<span class="item-title">
+Introduction to SQL
+</span>
+<span class="item-detail">
+DataCamp • Concluído em 2025
+</span>
+</li>
+
+<li>
+<span class="item-title">
+Intermediate Python
+</span>
+<span class="item-detail">
+DataCamp • Concluído em 2025
+</span>
+</li>
+
+<li>
+<span class="item-title">
+Introduction to Java
+</span>
+<span class="item-detail">
+DataCamp • Concluído em 2025
+</span>
+</li>
+
+</ul>
+
+</section>
+
+
+<section>
+
+<h2 class="section-title">
+Pesquisa & atividades acadêmicas
+</h2>
+
+<ul class="clean-list">
+
+<li>
+<span class="item-title">
+Monitor de Práticas de Leitura e Escrita
+</span>
+<span class="item-detail">
+Universidade Federal do Rio Grande do Norte
+</span>
+</li>
+
+<li>
+<span class="item-title">
+Monitor de Matemática
+</span>
+<span class="item-detail">
+Escola Contemporâneo
+</span>
+</li>
+
+<li>
+<span class="item-title">
+Síntese e caracterização de nanomateriais
+</span>
+<span class="item-detail">
+Projeto de Pesquisa • UFRN
+</span>
+</li>
+
+<li>
+<span class="item-title">
+Tecnologia aplicada à reabilitação
+</span>
+<span class="item-detail">
+Projeto de Pesquisa e Inovação
+</span>
+</li>
+
+</ul>
+
+</section>
+
+</div>
+
+
+<!-- EXPERIÊNCIAS ANTERIORES -->
+
+<section
+class="section"
+style="margin-top:19px;">
+
+<h2 class="section-title">
+Experiências anteriores
+</h2>
+
+<div class="previous-experience-box">
+
+<div class="previous-item">
+
+<div class="previous-company">
+CAERN
+</div>
+
+<div class="previous-role">
+Estagiário de Suporte e Manutenção
+</div>
+
+<div class="previous-period">
+JUL/2023 — ABR/2024
+</div>
+
+</div>
+
+
+<div class="previous-item">
+
+<div class="previous-company">
+Nestlé Distribuidora Ltda.
+</div>
+
+<div class="previous-role">
+Jovem Aprendiz • Auxiliar Administrativo de Logística
+</div>
+
+<div class="previous-period">
+MAI/2021 — AGO/2022
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ÁREAS -->
+
+<section
+class="section"
+style="margin-top:19px;">
+
+<h2 class="section-title">
+Áreas de atuação & interesse
+</h2>
+
+<div class="skills">
+
+<span class="skill">Desenvolvimento Full Stack</span>
+<span class="skill">Desenvolvimento Backend</span>
+<span class="skill">Inteligência Artificial</span>
+<span class="skill">IA Generativa</span>
+<span class="skill">Engenharia de Prompt</span>
+<span class="skill">Processamento de Sinais</span>
+<span class="skill">Análise de Dados</span>
+<span class="skill">Saúde Digital</span>
+<span class="skill">Automação</span>
+<span class="skill">Pesquisa & Inovação</span>
+
+</div>
+
+</section>
+
+</div>
+
+<div class="footer">
+CURRÍCULO • PÁGINA 2 DE 2
+</div>
+
+</main>
+
+</body>
+</html>
